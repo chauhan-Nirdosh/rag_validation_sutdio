@@ -1,0 +1,107 @@
+# Secrets and local environment files
+.env
+.env.*
+!.env.example
+*.env
+*.env.local
+*.env.*.local
+*.token
+*.credentials
+credentials.*
+secrets.*
+secret.*
+*.pem
+*.key
+*.pub
+*.crt
+*.cer
+*.p12
+*.pfx
+*.jks
+*.secret
+id_rsa*
+id_dsa*
+id_ecdsa*
+id_ed25519*
+
+# Python virtual environments
+.venv/
+.venv_win/
+venv/
+env/
+ENV/
+virtualenv/
+
+# Python caches and build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+pip-wheel-metadata/
+
+# Streamlit local config and secrets
+.streamlit/secrets.toml
+
+# Local app data: uploads, extracted documents, vector DBs, reports, and logs
+storage/uploads/*
+!storage/uploads/.gitkeep
+storage/extracted_text/*
+!storage/extracted_text/.gitkeep
+storage/page_images/*
+!storage/page_images/.gitkeep
+storage/chroma_db/*
+!storage/chroma_db/.gitkeep
+storage/reports/*
+!storage/reports/.gitkeep
+storage/*.log
+*.log
+*.out.log
+*.err.log
+
+# Local databases and generated data
+*.sqlite
+*.sqlite3
+*.db
+*.db-*
+*.parquet
+*.feather
+*.arrow
+
+# Local model and tool caches
+.cache/
+.hf-cache/
+.huggingface/
+.torch/
+models/
+
+# Local assistant/tooling metadata
+.agents/
+.codex/
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Temporary files, backups, and archives
+*.tmp
+*.temp
+*.bak
+*.backup
+*.orig
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+*.rar
